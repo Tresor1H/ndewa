@@ -36,3 +36,8 @@ Thumbs.db
 .flutter-plugins-dependencies
 Podfile.lock
 Pods/
+
+# Fichiers environnement
+.env
+.env.*
+!.env.example
