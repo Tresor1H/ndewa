@@ -1,0 +1,38 @@
+# Fichiers Flutter/Dart
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+pubspec.lock
+
+# Dossiers de build
+build/
+android/
+ios/
+web/
+linux/
+windows/
+macos/
+
+# Fichiers IDE
+.idea/
+.vscode/
+*.iml
+*.code-workspace
+
+# Fichiers système
+.DS_Store
+*.swp
+*~
+Thumbs.db
+
+# Fichiers environnement
+.env
+.env.*
+!.env.example
+
+# Fichiers générés
+.flutter-plugins
+.flutter-plugins-dependencies
+Podfile.lock
+Pods/
